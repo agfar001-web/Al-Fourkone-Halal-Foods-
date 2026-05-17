@@ -1,217 +1,182 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>AL-FOURKONE HALAL FOODS</title>
+export default function Website() { const products = [ { name: "Bissap", desc: "Boisson naturelle à base d’hibiscus.", emoji: "🍷", }, { name: "Baobab Mixed Bissap", desc: "Boisson vitaminée et rafraîchissante.", emoji: "🌺", }, { name: "Banana Chips", desc: "Snack croustillant et délicieux.", emoji: "🍌", }, { name: "Banana Ice Cream", desc: "Glace crémeuse à la banane.", emoji: "🍨", }, { name: "Soya Yogurt", desc: "Yaourt végétal sain et naturel.", emoji: "🥛", }, { name: "Biscuits", desc: "Biscuits gourmands artisanaux.", emoji: "🍪", }, ];
 
-  <style>
-    body{
-      font-family: Arial;
-      margin:0;
-      background:#f8f8f8;
-      color:#222;
-    }
+return ( <div className="min-h-screen bg-black text-white overflow-hidden"> {/* Hero Section */} <section className="relative px-6 py-24 bg-gradient-to-br from-green-950 via-black to-yellow-900 overflow-hidden"> <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top,_#facc15,_transparent_40%)]"></div>
 
-    header{
-      background:#0b5d1e;
-      color:white;
-      text-align:center;
-      padding:40px 20px;
-    }
+<div className="relative max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <div className="inline-block px-4 py-2 rounded-full bg-yellow-500/20 border border-yellow-500/40 text-yellow-300 text-sm mb-6">
+          Premium African Halal Food Brand
+        </div>
 
-    header h1{
-      font-size:40px;
-      margin:0;
-    }
+        <h1 className="text-5xl md:text-7xl font-black leading-tight">
+          AL-FOURKONE <span className="text-yellow-400">HALAL FOODS</span>
+        </h1>
 
-    header p{
-      font-size:20px;
-      color:#ffd700;
-    }
+        <p className="mt-8 text-xl text-gray-300 leading-9 max-w-2xl">
+          Boissons naturelles, snacks, desserts et produits alimentaires halal fabriqués au Bénin avec qualité, fraîcheur et authenticité.
+        </p>
 
-    .products{
-      padding:40px 20px;
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
-    }
+        <div className="mt-10 flex flex-wrap gap-4">
+          <button className="bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-8 py-4 rounded-2xl shadow-2xl text-lg transition">
+            Commander Maintenant
+          </button>
 
-    .card{
-      background:white;
-      border-radius:15px;
-      padding:20px;
-      box-shadow:0 4px 10px rgba(0,0,0,0.1);
-      text-align:center;
-    }
+          <button className="border border-white/30 hover:bg-white/10 px-8 py-4 rounded-2xl text-lg transition">
+            Voir Nos Produits
+          </button>
+        </div>
+      </div>
 
-    .card h2{
-      color:#0b5d1e;
-    }
+      <div className="grid grid-cols-2 gap-5">
+        <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/10 shadow-2xl">
+          <div className="text-5xl mb-4">🍷</div>
+          <h3 className="text-2xl font-bold text-yellow-300">BISSAP</h3>
+          <p className="mt-3 text-gray-300">Boisson rafraîchissante naturelle.</p>
+        </div>
 
-    footer{
-      background:#0b5d1e;
-      color:white;
-      text-align:center;
-      padding:20px;
-      margin-top:40px;
-    }
-  </style>
-</head>
+        <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/10 shadow-2xl mt-10">
+          <div className="text-5xl mb-4">🍌</div>
+          <h3 className="text-2xl font-bold text-yellow-300">Banana Chips</h3>
+          <p className="mt-3 text-gray-300">Snack croustillant premium.</p>
+        </div>
 
-<body>
+        <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/10 shadow-2xl -mt-6">
+          <div className="text-5xl mb-4">🥛</div>
+          <h3 className="text-2xl font-bold text-yellow-300">Soya Yogurt</h3>
+          <p className="mt-3 text-gray-300">Yaourt végétal sain.</p>
+        </div>
 
-<header>
-  <h1>AL-FOURKONE HALAL FOODS</h1>
-  <p>100% Natural • Quality & Taste</p>
-</header>
+        <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/10 shadow-2xl">
+          <div className="text-5xl mb-4">🍨</div>
+          <h3 className="text-2xl font-bold text-yellow-300">Banana Ice Cream</h3>
+          <p className="mt-3 text-gray-300">Dessert crémeux délicieux.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="products">
+  {/* About */}
+  <section className="py-16 px-6">
+    <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 className="text-4xl font-bold text-green-800 mb-6">
+          À Propos
+        </h2>
 
-  <div class="card">
-    <h2>🍷 BISSAP</h2>
-    <p>Boisson naturelle à base d’hibiscus.</p>
-  </div>
+        <p className="text-lg leading-8 text-gray-700">
+          AL-FOURKONE HALAL FOODS est une entreprise basée à
+          Tassi-Tedji, Malanville, Bénin, spécialisée dans la transformation
+          agroalimentaire et les produits naturels de qualité.
+        </p>
 
-  <div class="card">
-    <h2>🌺 Baobab Mixed Bissap</h2>
-    <p>Boisson vitaminée et rafraîchissante.</p>
-  </div>
+        <p className="mt-4 text-lg leading-8 text-gray-700">
+          Nos produits sont fabriqués avec des ingrédients soigneusement sélectionnés,
+          sans conservateurs nocifs, dans le respect des normes d’hygiène et de qualité.
+        </p>
+      </div>
 
-  <div class="card">
-    <h2>🍌 Banana Chips</h2>
-    <p>Snack croustillant et délicieux.</p>
-  </div>
+      <div className="bg-gradient-to-r from-green-700 to-yellow-500 rounded-3xl p-10 text-white shadow-2xl">
+        <h3 className="text-3xl font-bold mb-4">Notre Vision</h3>
+        <p className="text-lg leading-8">
+          Devenir une marque africaine de référence dans les produits alimentaires halal,
+          naturels et exportables à l’international.
+        </p>
+      </div>
+    </div>
+  </section>
 
-  <div class="card">
-    <h2>🍨 Banana Ice Cream</h2>
-    <p>Glace crémeuse à la banane.</p>
-  </div>
+  {/* Products */}
+  <section className="py-16 px-6 bg-white">
+    <div className="max-w-7xl mx-auto">
+      <h2 className="text-4xl font-bold text-center text-green-800 mb-12">
+        Nos Produits
+      </h2>
 
-  <div class="card">
-    <h2>🥛 Soya Yogurt</h2>
-    <p>Yaourt végétal sain et naturel.</p>
-  </div>
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {products.map((product, index) => (
+          <div
+            key={index}
+            className="bg-gradient-to-b from-yellow-50 to-white border border-yellow-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition"
+          >
+            <div className="text-6xl mb-4">{product.emoji}</div>
 
-  <div class="card">
-    <h2>🍪 Biscuits</h2>
-    <p>Biscuits gourmands artisanaux.</p>
-  </div>
+            <h3 className="text-2xl font-bold text-green-800 mb-3">
+              {product.name}
+            </h3>
 
-</section>
+            <p className="text-gray-600 leading-7">
+              {product.desc}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
 
-<footer>
-  <p>📞 0196008746</p>
-  <p>📍 Tassi-Tedji, Malanville, Bénin</p>
-</footer>
+  {/* Export Section */}
+  <section className="py-16 px-6 bg-gradient-to-r from-green-800 to-green-600 text-white">
+    <div className="max-w-5xl mx-auto text-center">
+      <h2 className="text-4xl font-bold mb-6">
+        Export & Partenariats
+      </h2>
 
-</body>
-</html><!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>AL-FOURKONE HALAL FOODS</title>
+      <p className="text-lg leading-8 max-w-3xl mx-auto">
+        Nous recherchons des distributeurs, supermarchés, restaurants et partenaires
+        internationaux intéressés par les produits alimentaires africains naturels.
+      </p>
 
-  <style>
-    body{
-      font-family: Arial;
-      margin:0;
-      background:#f8f8f8;
-      color:#222;
-    }
+      <div className="mt-8 flex flex-wrap justify-center gap-4">
+        <div className="bg-white/10 px-6 py-4 rounded-2xl">Distribution</div>
+        <div className="bg-white/10 px-6 py-4 rounded-2xl">Exportation</div>
+        <div className="bg-white/10 px-6 py-4 rounded-2xl">Grossistes</div>
+        <div className="bg-white/10 px-6 py-4 rounded-2xl">Private Label</div>
+      </div>
+    </div>
+  </section>
 
-    header{
-      background:#0b5d1e;
-      color:white;
-      text-align:center;
-      padding:40px 20px;
-    }
+  {/* Contact */}
+  <section className="py-16 px-6 bg-yellow-50">
+    <div className="max-w-4xl mx-auto text-center">
+      <h2 className="text-4xl font-bold text-green-800 mb-8">
+        Contactez-Nous
+      </h2>
 
-    header h1{
-      font-size:40px;
-      margin:0;
-    }
+      <div className="grid md:grid-cols-3 gap-6">
+        <div className="bg-white p-6 rounded-2xl shadow-lg">
+          <div className="text-4xl mb-3">📞</div>
+          <p className="font-semibold text-lg">Téléphone</p>
+          <p className="mt-2 text-gray-600">0196008746</p>
+        </div>
 
-    header p{
-      font-size:20px;
-      color:#ffd700;
-    }
+        <div className="bg-white p-6 rounded-2xl shadow-lg">
+          <div className="text-4xl mb-3">📍</div>
+          <p className="font-semibold text-lg">Adresse</p>
+          <p className="mt-2 text-gray-600">
+            Tassi-Tedji, Malanville, Bénin
+          </p>
+        </div>
 
-    .products{
-      padding:40px 20px;
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
-    }
+        <div className="bg-white p-6 rounded-2xl shadow-lg">
+          <div className="text-4xl mb-3">🌍</div>
+          <p className="font-semibold text-lg">Disponibilité</p>
+          <p className="mt-2 text-gray-600">
+            Commandes locales & export
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    .card{
-      background:white;
-      border-radius:15px;
-      padding:20px;
-      box-shadow:0 4px 10px rgba(0,0,0,0.1);
-      text-align:center;
-    }
+  {/* Footer */}
+  <footer className="bg-green-900 text-white py-8 text-center">
+    <p className="text-lg font-semibold">
+      AL-FOURKONE HALAL FOODS
+    </p>
 
-    .card h2{
-      color:#0b5d1e;
-    }
+    <p className="mt-2 text-green-200">
+      100% Natural • Quality & Taste
+    </p>
+  </footer>
+</div>
 
-    footer{
-      background:#0b5d1e;
-      color:white;
-      text-align:center;
-      padding:20px;
-      margin-top:40px;
-    }
-  </style>
-</head>
-
-<body>
-
-<header>
-  <h1>AL-FOURKONE HALAL FOODS</h1>
-  <p>100% Natural • Quality & Taste</p>
-</header>
-
-<section class="products">
-
-  <div class="card">
-    <h2>🍷 BISSAP</h2>
-    <p>Boisson naturelle à base d’hibiscus.</p>
-  </div>
-
-  <div class="card">
-    <h2>🌺 Baobab Mixed Bissap</h2>
-    <p>Boisson vitaminée et rafraîchissante.</p>
-  </div>
-
-  <div class="card">
-    <h2>🍌 Banana Chips</h2>
-    <p>Snack croustillant et délicieux.</p>
-  </div>
-
-  <div class="card">
-    <h2>🍨 Banana Ice Cream</h2>
-    <p>Glace crémeuse à la banane.</p>
-  </div>
-
-  <div class="card">
-    <h2>🥛 Soya Yogurt</h2>
-    <p>Yaourt végétal sain et naturel.</p>
-  </div>
-
-  <div class="card">
-    <h2>🍪 Biscuits</h2>
-    <p>Biscuits gourmands artisanaux.</p>
-  </div>
-
-</section>
-
-<footer>
-  <p>📞 0196008746</p>
-  <p>📍 Tassi-Tedji, Malanville, Bénin</p>
-</footer>
-
-</body>
-</html>
+); }
